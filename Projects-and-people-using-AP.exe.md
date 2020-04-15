@@ -4,4 +4,4 @@
 
 # People
 
-- Liz Znidersic (@lizznidersic)[https://twitter.com/lizznidersic] is using False Color Spectrograms to look for rare mash bird species
+- Liz Znidersic ([@lizznidersic](https://twitter.com/lizznidersic)) is using False Color Spectrograms to look for rare mash bird species
