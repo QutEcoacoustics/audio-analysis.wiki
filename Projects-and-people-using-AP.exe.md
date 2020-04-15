@@ -5,3 +5,4 @@
 # People
 
 - Liz Znidersic ([@lizznidersic](https://twitter.com/lizznidersic)) is using False Color Spectrograms to look for rare mash bird species
+- Jeremiah Kennedy @jjkenned used LDFCS to eliminate poor weather nights while visually scanning for nocturnal owls in Canada. 
